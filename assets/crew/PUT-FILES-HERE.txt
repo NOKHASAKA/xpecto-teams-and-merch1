@@ -1,0 +1,1 @@
+Put crew files here and point to them from data/*.js, e.g. "assets/crew/your-file.webp".

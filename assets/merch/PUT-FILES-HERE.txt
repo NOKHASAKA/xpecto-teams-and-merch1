@@ -1,0 +1,1 @@
+Put merch files here and point to them from data/*.js, e.g. "assets/merch/your-file.webp".
